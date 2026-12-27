@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ООО «ТЕМП» — Контрактное производство из металла и пластмасс</title>
+  <meta name="description" content="Концепт современного B2B-сайта ООО «ТЕМП» (г. Чебоксары). Механообработка на ЧПУ, литьё пластмасс, сборка и электромонтаж оборудования по ISO 9001:2015." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="ООО «ТЕМП» — Металлообработка, литьё пластмасс и сборка" />
+  <meta property="og:description" content="Полный цикл контрактного производства с 1996 года. Расчёт стоимости по чертежам за 24 часа." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">Т</span>
+        <span>
+          <strong>ООО «ТЕМП»</strong>
+          <small>Металл • Пластмассы • Сборка</small>
+        </span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#equipment">Парк станков</a>
+        <a href="#process">Как работаем</a>
+        <a href="#quality">Качество ISO</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-contact">
+          <a href="tel:+78352507088" class="phone-link">+7 (8352) 50-70-88</a>
+          <a href="mailto:sales@ooo-temp.ru" class="mail-link">sales@ooo-temp.ru</a>
+        </div>
+        <a href="#rfq" class="btn btn-accent">Запросить КП</a>
+        <button class="burger" id="burger" aria-label="Открыть меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid-bg"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="pill">С 1996 ГОДА • СЕРТИФИКАТ ГОСТ Р ИСО 9001-2015</span>
+          <h1>Контрактное производство <span>деталей из металла и пластика</span></h1>
+          <p class="lead">Механообработка на ЧПУ, литьё пластмасс, узловая сборка и электромонтаж оборудования под ключ. Расчёт коммерческого предложения по чертежам за 24 часа.</p>
+          <div class="hero-buttons">
+            <a href="#rfq" class="btn btn-accent btn-lg">Рассчитать по чертежу →</a>
+            <a href="#equipment" class="btn btn-outline btn-lg">Парк оборудования</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>30 лет</strong><span>опыта в РФ</span></div>
+            <div><strong>ISO 9001</strong><span>контроль ОТК</span></div>
+            <div><strong>24 часа</strong><span>ответ на запрос</span></div>
+          </div>
+        </div>
+
+        <div class="rfq-card" id="rfq">
+          <h2>Быстрый расчёт заказа (RFQ)</h2>
+          <p class="rfq-sub">Прикрепите чертёж или 3D-модель — инженер свяжется в течение рабочего дня.</p>
+          <form id="rfqForm">
+            <label>
+              <span>Имя и компания</span>
+              <input type="text" name="company" placeholder="Иван Петров, ООО «Пример»" required />
+            </label>
+            <label>
+              <span>Телефон или рабочий email</span>
+              <input type="text" name="contact" placeholder="+7 (___) ___-__-__ или name@company.ru" required />
+            </label>
+            <label>
+              <span>Направление</span>
+              <select name="direction">
+                <option>Механообработка на ЧПУ</option>
+                <option>Литьё пластмасс</option>
+                <option>Сборка оборудования</option>
+                <option>Электромонтаж</option>
+                <option>Комплексный заказ (под ключ)</option>
+              </select>
+            </label>
+            <label class="dropzone" id="dropzone">
+              <input type="file" id="drawingFile" accept=".pdf,.dwg,.dxf,.step,.stp,.iges,.igs,.zip,.rar" hidden />
+              <strong id="fileTitle">Прикрепить чертёж или 3D-модель</strong>
+              <span id="fileHint">PDF, DWG, DXF, STEP, IGES до 50 МБ</span>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Отправить на расчёт КП</button>
+            <p class="form-note">Демо-прототип: данные формы никуда не отправляются. На боевом сайте подключается защита 152-ФЗ и передача в CRM.</p>
+            <div class="form-success" id="formSuccess" hidden>✅ Заявка проверена! В рабочей версии сайта она мгновенно уйдёт технологу и в CRM.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ключевые производственные направления</h2>
+          <p>Один завод закрывает весь цикл — от детали на ЧПУ до собранного и испытанного изделия.</p>
+        </div>
+        <div class="cards-4">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>Механообработка ЧПУ</h3>
+            <p>Токарная и фрезерная обработка металлов и сплавов. Опытные и серийные партии с контролем допусков.</p>
+            <a href="#rfq" class="card-link">Рассчитать деталь →</a>
+          </article>
+          <article class="card orange">
+            <span class="card-num">02</span>
+            <h3>Литьё пластмасс</h3>
+            <p>Производство корпусных и технических изделий на термопластавтоматах, работа с пресс-формами заказчика.</p>
+            <a href="#rfq" class="card-link">Запросить тираж →</a>
+          </article>
+          <article class="card teal">
+            <span class="card-num">03</span>
+            <h3>Сборка оборудования</h3>
+            <p>Узловая и финальная сборка электротехнических и промышленных изделий с проверкой ОТК по ISO 9001.</p>
+            <a href="#rfq" class="card-link">Обсудить проект →</a>
+          </article>
+          <article class="card slate">
+            <span class="card-num">04</span>
+            <h3>Электромонтаж</h3>
+            <p>Сборка шкафов управления, жгутирование, тестирование и подготовка сопроводительной документации.</p>
+            <a href="#rfq" class="card-link">Отправить ТЗ →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="equipment">
+      <div class="container">
+        <div class="section-head">
+          <h2>Парк оборудования</h2>
+          <p>Ключевые станки предприятия (реальные модели из открытых новостей ООО «ТЕМП»).</p>
+        </div>
+        <div class="cards-3">
+          <div class="equip-card">
+            <span class="badge-soft">Механообработка</span>
+            <h3>1515MTV-E</h3>
+            <p>Современный обрабатывающий центр для точной и серийной обработки деталей. Подходит для стабильного повторения геометрии в партии.</p>
+            <div class="equip-meta">Статус: в работе • Поставка в новый корпус</div>
+          </div>
+          <div class="equip-card">
+            <span class="badge-soft">Токарный комплекс</span>
+            <h3>KTL52500</h3>
+            <p>Производительное токарное оборудование с ЧПУ для изготовления валов, втулок, фланцев и сложных тел вращения.</p>
+            <div class="equip-meta">Статус: в работе • Высокая повторяемость</div>
+          </div>
+          <div class="equip-card">
+            <span class="badge-soft">Фрезерная обработка</span>
+            <h3>SVL-1055</h3>
+            <p>Вертикально-фрезерный обрабатывающий центр для корпусных деталей, плит, кронштейнов и оснастки.</p>
+            <div class="equip-meta">Статус: в работе • Контроль качества ОТК</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <h2>Как мы запускаем заказ в работу</h2>
+          <p>Прозрачная схема взаимодействия для отделов закупок и главных инженеров.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-box"><strong>Шаг 1</strong><h3>Чертежи и ТЗ</h3><p>Вы прикрепляете PDF/DWG/STEP и указываете объём партии и желаемый срок.</p></div>
+          <div class="step-box"><strong>Шаг 2</strong><h3>Расчёт за 24 часа</h3><p>Технологи проверяют технологичность, подбирают маршрут и направляют КП.</p></div>
+          <div class="step-box"><strong>Шаг 3</strong><h3>Образец и серия</h3><p>Изготавливаем опытный образец, согласуем с ОТК и запускаем серию.</p></div>
+          <div class="step-box"><strong>Шаг 4</strong><h3>Документы и отгрузка</h3><p>ЭДО, паспорта качества по ISO 9001:2015 и доставка по всей России.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="quality">
+      <div class="container quality-inner">
+        <div>
+          <span class="pill">СИСТЕМА МЕНЕДЖМЕНТА КАЧЕСТВА</span>
+          <h2>Надёжность, подтверждённая 30 годами работы</h2>
+          <p>ООО «ТЕМП» основано в 1996 году. Система качества предприятия сертифицирована на соответствие ГОСТ Р ИСО 9001-2015 (ISO 9001:2015). Работаем в новом производственном корпусе в Чебоксарах с поставками по Поволжью и всей РФ.</p>
+        </div>
+        <div class="quality-box">
+          <div><strong>1996</strong><span>год основания предприятия</span></div>
+          <div><strong>ISO 9001</strong><span>действующий сертификат 2015</span></div>
+          <div><strong>ЭДО / NDA</strong><span>готовность к работе с крупными заводами</span></div>
+          <div><strong>Новый корпус</strong><span>расширенные производственные площади</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container contacts-grid">
+        <div>
+          <h2>Контакты ООО «ТЕМП»</h2>
+          <ul class="contact-list">
+            <li><strong>Адрес:</strong> Республика Чувашия, г. Чебоксары, пр-кт Тракторостроителей, д. 113г</li>
+            <li><strong>Режим работы:</strong> Пн–Сб, 07:30–16:00</li>
+            <li><strong>Телефон:</strong> <a href="tel:+78352507088">+7 (8352) 50-70-88</a></li>
+            <li><strong>Корпоративная почта (рекомендуемая):</strong> <a href="mailto:sales@ooo-temp.ru">sales@ooo-temp.ru</a></li>
+            <li><strong>Сообщество ВКонтакте:</strong> <a href="https://vk.com/ooo_temp21" target="_blank" rel="noopener">vk.com/ooo_temp21</a></li>
+          </ul>
+        </div>
+        <div class="cta-panel">
+          <h3>Нужен расчёт партии?</h3>
+          <p>Отправьте чертёж прямо сейчас — предложим цену и реальный срок изготовления под вашу задачу.</p>
+          <a href="#rfq" class="btn btn-accent btn-lg">Перейти к форме расчёта ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 ООО «ТЕМП» — Демо-концепт редизайна сайта</span>
+      <span>Подготовлено для презентации модернизации <strong>ooo-temp.ru</strong></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
